@@ -16,10 +16,11 @@ app.use(
     directives: {
       defaultSrc: ["'self'"],
       scriptSrc: ["'self'"],
-      styleSrc: ["'self'"]
-    }
+      styleSrc: ["'self'"],
+    },
   })
 );
+
 
 app.use('/public', express.static(process.cwd() + '/public'));
 
